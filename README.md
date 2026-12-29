@@ -4,7 +4,7 @@
 
 I study computer science and build tools for students, developers and teams.
 
-<samp><a href="https://sanjay-e.nettedfruit32.chatgpt.site/">portfolio</a> &nbsp; / &nbsp; <a href="https://sanjay-e.nettedfruit32.chatgpt.site/lab/">engineering notes</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/e-sanjay-154886356">linkedin</a></samp>
+<samp><a href="https://sanjay-e.nettedfruit32.chatgpt.site/">portfolio</a> &nbsp; / &nbsp; <a href="https://sanjay-e.nettedfruit32.chatgpt.site/lab/">engineering notes</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/sanjayedev">linkedin</a></samp>
 
 </div>
 
